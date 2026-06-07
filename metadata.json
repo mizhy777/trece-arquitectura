@@ -1,0 +1,6 @@
+{
+  "name": "Trece Arquitectura y Construcción",
+  "description": "Estudio premium de arquitectura, diseño y construcción centrado en la precisión técnica, vanguardia y sostenibilidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
